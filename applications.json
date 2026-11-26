@@ -1,0 +1,109 @@
+[
+  {
+    "id": "Y-104",
+    "rev": 1,
+    "received": "2026-04-29",
+    "items": [
+      {
+        "id": "A",
+        "kind": "home",
+        "district": "north",
+        "facts": {
+          "heritage": false
+        }
+      },
+      {
+        "id": "B",
+        "kind": "pipe",
+        "district": "joint",
+        "facts": {
+          "shared": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "Y-104",
+    "rev": 2,
+    "received": "2026-04-29",
+    "items": [
+      {
+        "id": "A",
+        "kind": "home",
+        "district": "north",
+        "facts": {
+          "heritage": false
+        }
+      },
+      {
+        "id": "B",
+        "kind": "pipe",
+        "district": "joint",
+        "facts": {
+          "shared": true,
+          "flood": false,
+          "survey": "repeat"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Y-104",
+    "rev": 3,
+    "received": "2026-04-29",
+    "items": [
+      {
+        "id": "A",
+        "kind": "home",
+        "district": "north",
+        "facts": {
+          "heritage": true
+        }
+      },
+      {
+        "id": "B",
+        "kind": "pipe",
+        "district": "joint",
+        "facts": {
+          "shared": true,
+          "flood": true,
+          "survey": "repeat"
+        }
+      }
+    ]
+  },
+  {
+    "id": "Y-105",
+    "rev": 1,
+    "received": "2026-05-02",
+    "items": [
+      {
+        "id": "C",
+        "kind": "pipe",
+        "district": "joint",
+        "facts": {
+          "shared": true,
+          "flood": false,
+          "survey": "standard",
+          "heritage": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "Y-106",
+    "rev": 1,
+    "received": "2026-04-30",
+    "items": [
+      {
+        "id": "D",
+        "kind": "pipe",
+        "district": "north",
+        "facts": {
+          "shared": true,
+          "flood": false
+        }
+      }
+    ]
+  }
+]

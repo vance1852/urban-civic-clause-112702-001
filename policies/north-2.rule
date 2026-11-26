@@ -1,0 +1,4 @@
+package north@2
+use common@2 as c
+rule n-new pipe when shared and c.repeat_needed -> approve reason "北区开放联合现场审查"
+overrides n-new city@2.c-pipe

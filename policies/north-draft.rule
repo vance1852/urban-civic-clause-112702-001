@@ -1,0 +1,4 @@
+package north@3
+use common@2 as c
+rule n-new pipe when flood and survey == "waived" -> approve reason "测绘免办"
+overrides n-new city@2.c-pipe

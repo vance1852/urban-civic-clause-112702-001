@@ -1,0 +1,6 @@
+package south@1
+use common@1 as c
+rule s-visit pipe when shared and c.repeat_needed -> review reason "南区现场核对"
+rule s-file pipe when shared and not c.repeat_needed -> approve reason "南区认可测绘"
+overrides s-visit city@1.c-pipe
+overrides s-file city@1.c-pipe

@@ -1,0 +1,45 @@
+[
+  {
+    "from_day": "2026-03-01",
+    "through": "2026-04-30",
+    "district": "north",
+    "versions": [
+      "city@1",
+      "north@1"
+    ]
+  },
+  {
+    "from_day": "2026-03-01",
+    "through": "2026-04-30",
+    "district": "joint",
+    "versions": [
+      "city@1",
+      "north@1",
+      "south@1"
+    ]
+  },
+  {
+    "from_day": "2026-05-01",
+    "through": null,
+    "district": "north",
+    "versions": [
+      "city@2",
+      "north@2"
+    ]
+  },
+  {
+    "from_day": "2026-05-01",
+    "through": null,
+    "district": "joint",
+    "versions": [
+      "city@2",
+      "north@3",
+      "south@2"
+    ],
+    "fallback": [
+      "city@2",
+      "north@2",
+      "south@2"
+    ]
+  }
+]

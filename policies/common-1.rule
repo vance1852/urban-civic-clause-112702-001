@@ -1,0 +1,6 @@
+package common@1
+fact survey: enum(standard, repeat)
+fact shared: bool
+fact flood: bool
+fact heritage: bool
+define repeat_needed := survey == "repeat"

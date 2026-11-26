@@ -1,0 +1,7 @@
+package city@1
+use common@1 as c
+rule c-pipe pipe when shared -> review reason "共用管线留待合审"
+rule c-home home when not heritage -> approve reason "普通住宅维修"
+rule c-hold pipe when shared and flood -> deny reason "积水风险暂缓"
+delegate north@1 pipe when shared and not flood
+delegate south@1 pipe when shared and not flood

@@ -1,0 +1,4 @@
+package south@2
+use common@2 as c
+rule s-new pipe when shared and c.repeat_needed -> review reason "南区要核对原测绘单"
+overrides s-new city@2.c-pipe

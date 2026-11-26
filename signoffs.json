@@ -1,0 +1,16 @@
+[
+  {
+    "receipt": "S-22",
+    "application": "Y-104",
+    "item": "A",
+    "revision": 1,
+    "versions": [
+      "city@1",
+      "north@1"
+    ],
+    "result": "approve",
+    "clauses": [
+      "city@1.c-home"
+    ]
+  }
+]
